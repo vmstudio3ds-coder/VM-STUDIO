@@ -56,8 +56,8 @@ test('galerias não ficam vazias e foco vertical (fy) bate com a galeria', () =>
   }
 });
 
-test('Acervo: abas e ordem (Filmes, Empreendimentos na prioridade, Exteriores, Interiores)', () => {
-  assert.deepEqual(CATS, ['Todos', 'Filmes', 'Empreendimentos', 'Exteriores', 'Interiores']);
+test('Acervo: abas e ordem (Filmes, Empreendimentos na prioridade, Exteriores, Interiores, Mobiliário)', () => {
+  assert.deepEqual(CATS, ['Todos', 'Filmes', 'Empreendimentos', 'Exteriores', 'Interiores', 'Mobiliário']);
   const s = sortAcervo([...A]);
   const cats = s.map((p) => p.c);
   assert.deepEqual([...new Set(cats)], CO, 'categorias agrupadas na ordem');
