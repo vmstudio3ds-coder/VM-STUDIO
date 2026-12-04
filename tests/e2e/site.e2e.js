@@ -88,7 +88,7 @@ test('computador: cada giro da roda do mouse avança exatamente uma janela', asy
 test('Acervo: abas na ordem certa e filtro por categoria', async () => {
   const { ctx, page } = await open();
   await ready(page);
-  assert.deepEqual(await page.locator('#filters button').allTextContents(), ['Todos', 'Filmes', 'Empreendimentos', 'Exteriores', 'Interiores']);
+  assert.deepEqual(await page.locator('#filters button').allTextContents(), ['Todos', 'Filmes', 'Empreendimentos', 'Exteriores', 'Interiores', 'Mobiliário']);
   const titles = await page.locator('#grid .t h4').allTextContents();
   assert.deepEqual(titles.slice(0, 10), ['Vale dos Barões', 'Nativus', 'Miradouro by Chartuni', 'Costa Dourada', 'Resort Aracê', 'Miradouro', 'Essenza da Mata', 'Espraiado', 'Porto Villa Residence', 'Santa Julia']);
   await page.locator('#filters button', { hasText: 'Filmes' }).click();

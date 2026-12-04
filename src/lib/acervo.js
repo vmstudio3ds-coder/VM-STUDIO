@@ -1,5 +1,5 @@
 /** Ordem das abas e das categorias no grid do Acervo. */
-export const CO = ['Filmes', 'Empreendimentos', 'Exteriores', 'Interiores'];
+export const CO = ['Filmes', 'Empreendimentos', 'Exteriores', 'Interiores', 'Mobiliário'];
 
 /** Prioridade dentro de uma categoria (quem não está na lista vem depois, na ordem original). */
 export const PRI = ['Miradouro', 'Essenza da Mata', 'Espraiado', 'Porto Villa Residence', 'Santa Julia'];
